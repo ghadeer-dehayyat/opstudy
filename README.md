@@ -8,6 +8,9 @@ A self-contained Arabic/English learning site for the UNSW-NB15 team project. Op
 - Per-lesson MCQs, mixed quiz, viva flashcards with scheduled self-review, glossary, source links and locally saved progress.
 - Version-labelled evidence: Ghadeer's matched-environment five-class baseline and final Joint PSO run; selected XAI/GD/unknown details are from the available team report snapshot. Old nine-class values are not used as the final benchmark.
 
+## Final report defense
+Open #defense for the bilingual study studio aligned to the supplied final report and notebook. It includes a searchable oral-question bank, self-rated mixed mock defenses, calculations and the approved report tables. The separate Joint PSO experiment is explicitly not part of the approved notebook/report. No private source documents or student IDs are embedded.
+
 ## Deploy
 In GitHub: Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save. GitHub builds the page after enabling this setting. All paths are relative.
 
