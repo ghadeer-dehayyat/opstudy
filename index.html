@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191a2d">
+<meta name="description" content="OPStudy — bilingual study guide for the UNSW-NB15 optimization project, with visual explanations, interactive labs and viva practice.">
+<title>OPStudy | مختبر دراسة المشروع</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="lessons.js"></script><script defer src="optimization.js"></script><script defer src="explain.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">انتقل إلى المحتوى / Skip to content</a>
+<div id="shell">
+<aside id="sidebar" aria-label="Study navigation">
+  <a href="#home" class="brand" aria-label="OPStudy home"><span class="logo">Op<span>↗</span></span><span><strong>OP<span>Study</span></strong><small>OPTIMIZATION LAB</small></span></a>
+  <div class="progressbox"><div class="progress-head"><span id="nav-progress-label">تقدّمك</span><b id="progress-count">0%</b></div><div class="progress"><i id="progress-fill"></i></div><small id="progress-detail"></small></div>
+  <nav id="nav"></nav>
+  <div class="side-foot">UNSW-NB15 · 2026–27<br><span>Learn · Explain · Defend</span></div>
+</aside>
+<div class="main">
+<header class="topbar">
+  <button id="menu" class="iconbtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <div id="crumb" class="crumb">OPStudy</div>
+  <div class="tools"><button id="searchbtn" class="iconbtn searchbtn" aria-label="Search">⌕ <span>بحث / Search</span><kbd>Ctrl K</kbd></button>
+  <div class="seg" aria-label="Language"><button data-lang="ar">عربي</button><button data-lang="both">AR + EN</button><button data-lang="en">EN</button></div>
+  <button id="theme" class="iconbtn" aria-label="Toggle color theme">◐</button></div>
+</header>
+<main id="content" tabindex="-1"></main>
+<footer>OPStudy · Independent study resource · <a href="#sources">المراجع / Sources</a></footer>
+</div>
+</div>
+<dialog id="searchdlg"><div class="search-head"><input id="searchinput" type="search" placeholder="ابحثي عن مصطلح أو موضوع / Search lessons…" aria-label="Search lessons"><button id="closesearch" class="iconbtn" aria-label="Close">×</button></div><div id="searchresults"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>فعّلي JavaScript لعرض الدروس والتجارب التفاعلية. Enable JavaScript to use the study guide.</noscript>
+</body></html>
